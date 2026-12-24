@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/src/main/java/com/example/mapper/EmployeeMapper.java" value="0670d5c3-8407-4f72-9ff6-5e146071e6ab" />
+    <file url="file://$PROJECT_DIR$/src/main/resources/com/example/mapper/EmployeeMapper.xml" value="0670d5c3-8407-4f72-9ff6-5e146071e6ab" />
+  </component>
+</project>
